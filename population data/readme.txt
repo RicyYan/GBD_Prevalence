@@ -1,0 +1,1 @@
+The data of forecasted population was download from https://ghdx.healthdata.org/record/ihme-data/global-population-forecasts-2017-2100 on August 13, 2023.
